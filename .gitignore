@@ -1,3 +1,7 @@
 .obsidian/plugins 
 .obsidian/workspace.json 
 .obsidian/workspaces.json
+.obsidian
+.trash
+.vscode
+conflict-files-obsidian-git.md
